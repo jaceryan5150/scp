@@ -1,0 +1,1 @@
+"""SCP — Stigmergic Capture Platform."""
